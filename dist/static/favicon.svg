@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#25201b"/>
+      <stop offset="55%" stop-color="#161310"/>
+      <stop offset="100%" stop-color="#0e0c0a"/>
+    </linearGradient>
+    <radialGradient id="aura3" cx="50%" cy="32%" r="52%">
+      <stop offset="0%" stop-color="#f5d393" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#d9a45b" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7dc9f" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#b57429" stop-opacity="0.44"/>
+    </linearGradient>
+    <linearGradient id="bookL3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fae2b0"/>
+      <stop offset="100%" stop-color="#c98838"/>
+    </linearGradient>
+    <linearGradient id="bookR3" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f0c77c"/>
+      <stop offset="100%" stop-color="#a86823"/>
+    </linearGradient>
+    <linearGradient id="star3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff8e3"/>
+      <stop offset="52%" stop-color="#e8b76a"/>
+      <stop offset="100%" stop-color="#c096f8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2.5" y="2.5" width="59" height="59" rx="15" fill="url(#bg3)"/>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="15" fill="url(#aura3)"/>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="15" fill="none" stroke="url(#rim3)" stroke-width="1.6"/>
+
+  <!-- Radiant 4-point clarity star rising from the open book -->
+  <path fill="url(#star3)" d="M 32 9.5 L 34.6 17.4 L 42.5 20 L 34.6 22.6 L 32 30.5 L 29.4 22.6 L 21.5 20 L 29.4 17.4 Z"/>
+  <!-- Tiny companion dust sparkles -->
+  <circle cx="20.5" cy="15.5" r="1.5" fill="#f7dc9f" opacity="0.72"/>
+  <circle cx="43.5" cy="15.5" r="1.5" fill="#c7a0fa" opacity="0.8"/>
+
+  <!-- Symmetrical open book pages -->
+  <path fill="url(#bookL3)" d="M 31 35 C 25.5 31.2 18.2 30.6 11.5 32.5 V 48.2 C 18.2 46.5 25.4 47.2 31 50.8 Z"/>
+  <path fill="url(#bookR3)" d="M 33 35 C 38.5 31.2 45.8 30.6 52.5 32.5 V 48.2 C 45.8 46.5 38.6 47.2 33 50.8 Z"/>
+  <!-- Subtle hardcover base rim -->
+  <path fill="none" stroke="#f6d89e" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round" d="M 10.5 51.2 C 17.8 49.4 25.6 50.2 32 53.5 C 38.4 50.2 46.2 49.4 53.5 51.2"/>
+</svg>

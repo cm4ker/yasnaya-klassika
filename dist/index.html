@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ясная классика — Живая библиотека</title>
+  <meta name="yk-static" content="1">
+  <meta name="description" content="Мировая классика в 6 режимах чтения: от оригинала XIX века и ясного современного русского до пацанского, корпоративного IT и зумерского — со сносками и шпаргалкой по героям.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ясная классика — Живая библиотека">
+  <meta property="og:description" content="Переключай любую страницу на лету между 6 режимами чтения без потери смысла.">
+  <meta property="og:url" content="https://books.cm4ker.ru/">
+  <meta property="og:image" content="https://books.cm4ker.ru/static/img/hero_alchemy.webp">
+  <link rel="icon" type="image/svg+xml" href="/static/favicon.svg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/static/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <nav class="navbar" id="mainNavbar">
+    <div class="nav-inner">
+      <a class="logo" id="logoHome" href="#/">
+        <img class="logo-mark" src="/static/img/logo.svg" alt="" width="36" height="36">
+        <div class="logo-text">
+          <div class="logo-title">Ясная классика</div>
+          <div class="logo-sub">Живая библиотека</div>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <div class="search-box">
+          <button type="button" class="search-submit" id="searchSubmitBtn" aria-label="Искать" title="Искать">⌕</button>
+          <input type="search" id="searchInput" placeholder="Поиск…" maxlength="100" autocomplete="off" aria-label="Поиск по книгам">
+        </div>
+        <button type="button" class="icon-btn nav-compact-btn" id="openBookmarksBtn" aria-label="Закладки" title="Закладки">
+          <span class="btn-icon" aria-hidden="true">★</span>
+          <span class="btn-label">Закладки</span>
+        </button>
+        <button type="button" class="icon-btn nav-compact-btn" id="cycleThemeBtn" aria-label="Тема: Бархат" title="Тема: Бархат">
+          <span class="btn-icon" id="themeBtnIcon" aria-hidden="true">☾</span>
+          <span class="btn-label" id="themeBtnLabel">Тема: Бархат</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="viewRoot"></main>
+
+  <!-- Slide-over Backdrop + Side Panel (X-Ray / Bookmarks / Search) -->
+  <div class="backdrop" id="panelBackdrop"></div>
+  <aside class="side-panel" id="sidePanel" role="dialog" aria-modal="true" aria-labelledby="panelTitle">
+    <div class="panel-head">
+      <h2 id="panelTitle">Панель</h2>
+      <button type="button" class="icon-btn" id="closePanelBtn">Закрыть</button>
+    </div>
+    <p id="panelSub" class="panel-sub"></p>
+    <div id="panelBody"></div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

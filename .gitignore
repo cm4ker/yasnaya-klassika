@@ -1,0 +1,27 @@
+# Local databases, caches & secrets
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+*secret*
+*credential*
+*.key
+*.pem
+
+# Pipeline intermediate artifacts
+work_*/
+sources/
+output_*/
+fonts_src/
+*.tgz
+*.tar.gz
+*.log
+*.bak
+
+# Python & OS
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
